@@ -1,6 +1,6 @@
 resource "aws_security_group" "main" {
   name        = var.sg_name
-  description = var.escription
+  description = var.description
   vpc_id      = var.vpc_id
 
   tags = merge(

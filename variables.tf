@@ -18,7 +18,7 @@ variable "vpc_id" {
   
 }
 
-variable "escription" {
+variable "description" {
     type = string
   
 }
